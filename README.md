@@ -105,3 +105,7 @@ React/react-dom 锁到 18.3.1、Babel 锁到 7.28.4，加 SRI 与显式 classic 
 GtkScrolledWindow，是上游主题层的布局 WARNING：无 `critical`、无 panic、
 窗口稳定存活。应用侧已对 `scroll()` 与 multiline `input()` 都设
 `.scrollbar(false)` 表达意图。
+
+## 许可证
+
+MIT，见 [LICENSE](./LICENSE)。
